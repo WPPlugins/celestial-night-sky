@@ -1,0 +1,60 @@
+/* Page presentation only. Exclude widget containers, including shortcode widgets. */
+.cnst2-tonights-sky.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) {
+    padding:28px;
+    background:linear-gradient(145deg,#123652,#0c283e);
+}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) > .cnst2-tonights-sky__header {
+    margin:0 0 24px;
+    padding:0 0 24px;
+    border-bottom:1px solid rgba(255,255,255,.17);
+}
+.cnst2-tonights-sky.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__header h2 {
+    margin:6px 0 8px;
+    font:700 clamp(30px,5cqi,40px)/1.15 Georgia,"Times New Roman",serif;
+}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__modules {
+    gap:20px;
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));
+    align-items:start;
+}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__module {
+    min-width:0;
+    margin:0;
+    padding:22px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:8px;
+    background:rgba(255,255,255,.035);
+}
+.cnst2-tonights-sky.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__module h3 {
+    margin:0 0 18px;
+    font:800 11px/1.4 Arial,sans-serif;
+    letter-spacing:.12em;
+}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__targets {display:grid;gap:12px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__targets li,
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__targets li:last-child {
+    margin:0;
+    padding:16px;
+    border:0;
+    border-left:2px solid #c89a42;
+    border-radius:0 5px 5px 0;
+    background:rgba(0,0,0,.13);
+}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__targets em {margin-bottom:5px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__targets strong {font-size:20px;overflow-wrap:anywhere;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__targets span {font-size:13px;margin-top:7px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-page-reason {margin:10px 0 0;font:400 13px/1.6 Arial,sans-serif;color:#c7d8e3;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__moon-summary {flex-wrap:wrap;gap:18px;margin:8px 0 24px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__moon-disc {width:92px;height:92px;flex-basis:92px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__moon-summary strong {font-size:22px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__facts {gap:16px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__facts div {padding-top:13px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__facts dd {margin-top:6px;font-size:21px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-page-lunar-details {margin:22px 0 0;display:grid;gap:16px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-page-lunar-details div {border-top:1px solid rgba(255,255,255,.15);padding-top:13px;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-page-lunar-details dt {font:800 10px/1.4 Arial,sans-serif;color:#bcd0de;text-transform:uppercase;letter-spacing:.1em;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-page-lunar-details dd {margin:6px 0 0;font:700 18px/1.4 Georgia,serif;}
+.cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-page-lunar-details small {display:block;color:#bcd0de;font:400 12px/1.6 Arial,sans-serif;}
+@container (max-width:380px) {
+    .cnst2-tonights-sky--page:not(:where(.widget, .widget_block, .sidebar) *) .cnst2-tonights-sky__module {padding:16px;}
+}

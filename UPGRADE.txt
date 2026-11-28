@@ -1,0 +1,10 @@
+Celestial Night Sky 0.10.4 - Readme header correction
+
+Adds Tested up to: 7.1, based on the user's successful installation and
+plugin test on celestialwebdevelopment.com. The connected site reports
+WordPress 7.1.6-alpha-65696 and PHP 8.3.37. This records testing on that
+development build; it does not claim a separate stable-release matrix.
+
+No runtime changes beyond the version identifier. Upload this ZIP through
+WordPress and replace the previous installation. Settings and keys remain.
+Rerun Plugin Check to confirm missing_readme_header_tested is resolved.

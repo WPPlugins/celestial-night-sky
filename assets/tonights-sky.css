@@ -1,0 +1,293 @@
+.cnst2-tonights-sky {
+    box-sizing: border-box;
+    width: 100%;
+    border-top: 4px solid #c89a42;
+    background: #123652;
+    color: #fff;
+    padding: 28px 24px;
+    box-shadow: 0 12px 28px rgba(18, 54, 82, 0.16);
+}
+
+.cnst2-tonights-sky *,
+.cnst2-tonights-sky *::before,
+.cnst2-tonights-sky *::after {
+    box-sizing: border-box;
+}
+
+.cnst2-tonights-sky h2,
+.cnst2-tonights-sky h3,
+.cnst2-tonights-sky strong,
+.cnst2-tonights-sky dd {
+    color: #fff;
+}
+
+.cnst2-tonights-sky__header h2 {
+    margin: 4px 0;
+    font: 700 29px/1.15 Georgia, "Times New Roman", serif;
+    letter-spacing: -0.015em;
+    text-transform: none;
+}
+
+.cnst2-tonights-sky__header p,
+.cnst2-tonights-sky__module p {
+    margin: 0;
+    color: #c7d8e3;
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.cnst2-tonights-sky__eyebrow,
+.cnst2-tonights-sky__targets em {
+    display: block;
+    color: #c89a42;
+    font: 800 9px/1.3 Lato, Arial, sans-serif;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.cnst2-tonights-sky__module {
+    margin-top: 21px;
+    padding-top: 19px;
+    border-top: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.cnst2-tonights-sky__module h3 {
+    margin: 0 0 9px;
+    font: 800 11px/1.35 Lato, Arial, sans-serif;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.cnst2-tonights-sky__targets {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cnst2-tonights-sky__targets li {
+    padding: 11px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.cnst2-tonights-sky__targets li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.cnst2-tonights-sky__targets strong,
+.cnst2-tonights-sky__targets small,
+.cnst2-tonights-sky__targets span {
+    display: block;
+}
+
+.cnst2-tonights-sky__targets strong {
+    font: 700 16px/1.25 Georgia, "Times New Roman", serif;
+}
+
+.cnst2-tonights-sky__targets small {
+    margin-top: 1px;
+    color: #bdd0dc;
+    font-size: 10px;
+}
+
+.cnst2-tonights-sky__targets span {
+    margin-top: 3px;
+    color: #bcd0de;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.cnst2-tonights-sky__moon-summary {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 12px 0 14px;
+}
+
+.cnst2-tonights-sky__moon-summary strong,
+.cnst2-tonights-sky__moon-summary span {
+    display: block;
+}
+
+.cnst2-tonights-sky__moon-summary strong {
+    font: 700 16px/1.25 Georgia, "Times New Roman", serif;
+}
+
+.cnst2-tonights-sky__moon-summary span {
+    margin-top: 2px;
+    color: #bcd0de;
+    font-size: 11px;
+}
+
+.cnst2-tonights-sky__moon-disc {
+    position: relative;
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #142332;
+    box-shadow: inset -8px -4px 14px rgba(0, 0, 0, 0.35), 0 0 0 1px #d7e0e7;
+}
+
+.cnst2-tonights-sky__moon-disc::before {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: #f4f0dd;
+    content: "";
+}
+
+.cnst2-tonights-sky__moon-disc::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: calc(100% - var(--cnst2-moon-light));
+    height: 100%;
+    background: #142332;
+    box-shadow: -5px 0 10px rgba(20, 35, 50, 0.4);
+    content: "";
+}
+
+.cnst2-tonights-sky__facts {
+    display: grid;
+    gap: 9px;
+    margin: 11px 0 0;
+}
+
+.cnst2-tonights-sky__facts--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.cnst2-tonights-sky__facts--conditions {
+    grid-template-columns: 1fr;
+}
+
+.cnst2-tonights-sky__facts div {
+    min-width: 0;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.cnst2-tonights-sky__facts dt {
+    color: #bcd0de;
+    font: 800 9px/1.3 Lato, Arial, sans-serif;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.cnst2-tonights-sky__facts dd {
+    overflow-wrap: anywhere;
+    margin: 2px 0 0;
+    font: 700 15px/1.25 Georgia, "Times New Roman", serif;
+}
+
+.cnst2-tonights-sky__rating {
+    display: block;
+    margin-bottom: 5px;
+    font: 700 18px/1.25 Georgia, "Times New Roman", serif;
+}
+
+.cnst2-tonights-sky__text-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #fff !important;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.cnst2-tonights-sky__cta {
+    display: block;
+    margin-top: 23px;
+    padding: 13px 12px;
+    background: #fff;
+    color: #123652 !important;
+    font: 800 10px/1.4 Lato, Arial, sans-serif;
+    letter-spacing: 0.05em;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.cnst2-tonights-sky__cta:hover,
+.cnst2-tonights-sky__cta:focus {
+    background: #eef3f6;
+    text-decoration: underline;
+}
+
+/* The card supplies its own border and spacing inside Kale sidebars. */
+.sidebar .widget.widget_cnst2_tonights_sky,
+.sidebar .widget.widget_cnst2_tonights_sky_widget {
+    border-top: 0;
+    padding-top: 0;
+}
+
+@media (max-width: 767px) {
+    .cnst2-tonights-sky {
+        padding: 24px 20px;
+    }
+
+    .cnst2-tonights-sky__header h2 {
+        font-size: 27px;
+    }
+}
+
+.cnst2-tonights-sky {font-family:Arial,sans-serif;font-size:14px;line-height:1.5;text-align:left;font-style:normal;}
+.cnst2-tonights-sky__targets li::marker {content:'';}
+.cnst2-tonights-sky__targets em {font-style:normal;}
+.cnst2-tonights-sky__moon-summary > div:last-child {min-width:0;}
+
+/* Page shortcodes adapt to their available content width; widgets stay compact. */
+.cnst2-tonights-sky.cnst2-tonights-sky--page {
+    padding: clamp(24px, 4vw, 44px);
+    container-type: inline-size;
+}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__modules {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    column-gap: 36px;
+    align-items: start;
+}
+.cnst2-tonights-sky.cnst2-tonights-sky--page .cnst2-tonights-sky__header h2 {
+    font: 700 clamp(30px, 4vw, 42px)/1.15 Georgia, "Times New Roman", serif;
+}
+.cnst2-tonights-sky.cnst2-tonights-sky--page .cnst2-tonights-sky__module h3 {
+    font: 800 12px/1.4 Arial, sans-serif;
+    letter-spacing: .12em;
+}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__header p {font: 400 14px/1.6 Arial,sans-serif;}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__targets strong,
+.cnst2-tonights-sky--page .cnst2-tonights-sky__moon-summary strong {font-size:21px;}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__targets span,
+.cnst2-tonights-sky--page .cnst2-tonights-sky__moon-summary span {font:400 14px/1.6 Arial,sans-serif;}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__targets small {font:400 12px/1.5 Arial,sans-serif;}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__targets li {padding:16px 0;}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__moon-disc {width:80px;height:80px;flex-basis:80px;}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__facts dd {font-size:20px;}
+.cnst2-tonights-sky--page .cnst2-tonights-sky__module p {font:400 14px/1.6 Arial,sans-serif;}
+
+
+/* Widget containers always use the original compact card, even for a shortcode. */
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky {
+    padding:28px 24px !important;
+    container-type:normal;
+}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__modules {display:block;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__header h2 {
+    margin:4px 0 !important;
+    font:700 29px/1.15 Georgia,"Times New Roman",serif !important;
+}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__header p,
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__module p {margin:0;font:400 12px/1.55 Arial,sans-serif;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__module h3 {margin:0 0 9px;font:800 11px/1.35 Arial,sans-serif;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__targets strong,
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__moon-summary strong {font:700 16px/1.25 Georgia,"Times New Roman",serif;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__targets span,
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__moon-summary span {font:400 11px/1.4 Arial,sans-serif;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__targets small {font:400 10px/1.4 Arial,sans-serif;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__targets li {padding:11px 0;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__targets li:last-child {padding-bottom:0;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__moon-disc {width:58px;height:58px;flex-basis:58px;}
+:is(.widget, .widget_block, .sidebar) .cnst2-tonights-sky .cnst2-tonights-sky__facts dd {font:700 15px/1.25 Georgia,"Times New Roman",serif;}
+/* Prevent theme heading margins from adding empty space in the page header. */
+.cnst2-tonights-sky.cnst2-tonights-sky--page .cnst2-tonights-sky__header h2 {margin:4px 0 10px;}
