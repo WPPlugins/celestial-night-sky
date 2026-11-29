@@ -1,5 +1,5 @@
 === Celestial Night Sky ===
-Contributors: celestialwebdevelopment
+Contributors: johnfoo
 Tags: astronomy, moon, observing, sky, widget
 Requires at least: 6.0
 Tested up to: 7.1
@@ -43,11 +43,11 @@ Service support: https://clients.celestialwebdevelopment.com/?support=1
 
 Browser location is optional and starts only when the administrator clicks Use my current location and grants browser permission. Coordinates and the device timezone populate the settings form; the plugin does not use a reverse-geocoding service. Review and save the values before use. The browser or operating system may use its own location provider.
 
-Distribution and future plugin updates are intended exclusively for WordPress.org. This candidate has not yet been approved or published there. It contains no custom updater.
+Celestial Night Sky is distributed and updated through WordPress.org.
 
 == Installation ==
 
-1. Before directory approval, install the provided celestial-night-sky-0.10.4.zip through Plugins > Add New > Upload Plugin. Back up first; choose to replace an existing unified installation. After WordPress.org approval and publication, install and update through WordPress using the approved directory listing.
+1. In WordPress, go to Plugins > Add New, search for Celestial Night Sky, and install and activate it.
 2. Keep the existing settings and installation key. Open Settings > Celestial Night Sky and check the connection.
 3. On a new installation, set the observing label, coordinates and timezone and explicitly enable the service connection if desired.
 4. Use [celestial_night_sky] for a page dashboard or add Celestial: Tonight's Sky to the sidebar. An expanded page can use [celestial_night_sky max_targets="8"], within its service allowance.
@@ -68,6 +68,10 @@ Service tier, calculation allowances, target limits and explicit private-workspa
 
 = Do print actions consume another calculation? =
 No. They print an already returned plan using local templates. Club Full Print and Checklist Print preserve the original agenda formats.
+
+== Screenshots ==
+
+1. Tonight's Sky sidebar widget with observing targets, the current Moon phase, and moonrise and moonset times.
 
 == Changelog ==
 
